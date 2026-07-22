@@ -1,96 +1,198 @@
-<html>
-    <head>
-        <style>
-            td{
-          background: rgba(255, 255, 255, 0.1);
-          backdrop-filter: blur(10px);
-          padding: 15px 15px;
-          border-radius: 20px;
-          border: 1px solid rgba(255, 255, 255, 0.3);
-          color: #ffffff;
-          font-family: 'Segoe UI', Arial, sans-serif;
-          text-align: center;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trainee Registration Form</title>
 
-            }
-        </style>
-    </head>
-    <body background="../IMG/GD.gif" width="1350" height="650" align="center">
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <table cellpadding="15" width="400" align="center" border="1">
-            <tr>
-                <td align="center">
-                    <h3><u>Traineer Form</u></h3>
-                    <table>
-                        <tr>
-                            <td>Name:-</td>
-                            <td><input type="text"></td>
-                        </tr>
-                        <tr>
-                            <td>Email:-</td>
-                            <td><input type="text"></td>
-                        </tr>
-                        <tr>
-                            <td>D.O.J.:-</td>
-                            <td><input type="date" name="date"></td>
-                        </tr>
-                        <tr>
-                            <td>Qualification:-</td>
-                            <td>
-                            <select name=" " align="right">
-                            <option value="">Qualification</option>
-                            <option value="M.Tech">M.Tech</option>
-                             <option value="MCA">MCA</option>
-                             <option value="MCM">MCM</option>
-                             <option value="B.tech">B.tech</option>
-                             <option value="Poly">Poly</option>
-                            </select>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>Gender:-</td>
-                            <td>
-                            <select name=" ">
-                            <option value="">Gender</option>
-                            <option value="Male">Male</option>
-                             <option value="Female">Female</option>
-                             <option value="TransGender">TransGender</option>
-                            </select>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>Designation:-</td>
-                            <td><input type="text"></td>
-                        </tr>
-                        <tr>
-                            <td>Work Experience:-</td>
-                            <td><input type="text"></td>
-                        </tr>
-                        <tr>
-                            <td>Address:-</td>
-                            <td><input type="text"></td>
-                        </tr>
-                        <tr>
-                            <td>Username:-</td>
-                            <td><input type="text"></td>
-                        </tr>
-                        <tr>
-                            <td>Address:-</td>
-                            <td><input type="text"></td>
-                        </tr>
-                        <tr>
-                            <td colspan="2" align="center">
-                                <a href="Traineersignup.html"><br><input type="submit" value="Save"></a>
-                                <a href="Textbox.html"><input type="button" value="Cancel"></a>
-                                </td>
-                        </tr>
-            </tr>
+<style>
 
-        </table>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, Arial, sans-serif;
+}
 
+body{
+    background:url("../IMG/GD.gif") no-repeat center center/cover;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
 
-    </body>
+.container{
+    width:480px;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.3);
+    border-radius:20px;
+    padding:25px;
+    color:white;
+    box-shadow:0 0 20px rgba(0,0,0,.4);
+}
+
+.container h2,
+.container h3{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+table{
+    width:100%;
+}
+
+td{
+    padding:10px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+    font-size:15px;
+}
+
+textarea{
+    resize:none;
+}
+
+.buttons{
+    text-align:center;
+}
+
+.buttons input{
+    width:120px;
+    margin:10px 5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.save{
+    background:#00c853;
+    color:white;
+}
+
+.save:hover{
+    background:#009624;
+}
+
+.cancel{
+    background:#d50000;
+    color:white;
+}
+
+.cancel:hover{
+    background:#a00000;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2><u>Create Your Trainee Account</u></h2>
+<h3><u>Trainee Registration Form</u></h3>
+
+<form action="Traineersignup.html" method="post">
+
+<table>
+
+<tr>
+<td>Name :</td>
+<td><input type="text" name="name" placeholder="Enter Full Name" required></td>
+</tr>
+
+<tr>
+<td>Email :</td>
+<td><input type="email" name="email" placeholder="Enter Email" required></td>
+</tr>
+
+<tr>
+<td>Date of Joining :</td>
+<td><input type="date" name="doj" required></td>
+</tr>
+
+<tr>
+<td>Qualification :</td>
+<td>
+<select name="qualification" required>
+<option value="">Select Qualification</option>
+<option>M.Tech</option>
+<option>MCA</option>
+<option>MCM</option>
+<option>B.Tech</option>
+<option>Polytechnic</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Gender :</td>
+<td>
+<select name="gender" required>
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Transgender</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Designation :</td>
+<td><input type="text" name="designation" placeholder="Enter Designation" required></td>
+</tr>
+
+<tr>
+<td>Work Experience :</td>
+<td><input type="number" name="experience" placeholder="Experience in Years" min="0" required></td>
+</tr>
+
+<tr>
+<td>Address :</td>
+<td>
+<textarea name="address" rows="3" placeholder="Enter Address" required></textarea>
+</td>
+</tr>
+
+<tr>
+<td>Username :</td>
+<td><input type="text" name="username" placeholder="Enter Username" required></td>
+</tr>
+
+<tr>
+<td>Password :</td>
+<td><input type="password" name="password" placeholder="Enter Password" required></td>
+</tr>
+
+<tr>
+<td colspan="2" class="buttons">
+
+<input type="submit" value="Save" class="save">
+
+<input
+type="reset"
+value="Cancel"
+class="cancel"
+onclick="window.location.href='Textbox.html'">
+
+</td>
+</tr>
+
+</table>
+
+</form>
+
+</div>
+
+</body>
 </html>
